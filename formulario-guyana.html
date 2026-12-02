@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Formulario de inmigración de Guyana | VILLAR &amp; FAMILY GROUP</title>
+  <style>
+    :root {
+      --azul-noche: #06182f;
+      --azul-profundo: #0c2c54;
+      --azul-marino: #14437a;
+      --oro: #d9a421;
+      --oro-brillante: #f7d568;
+      --blanco: #ffffff;
+      --fondo-pagina: #091d38;
+      --fondo-tarjeta: #f8fafc;
+      --texto: #1e293b;
+      --texto-suave: #475569;
+      --borde: #cbd5e1;
+      --verde-wa: #16a34a;
+      --verde-wa-hover: #15803d;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background-color: var(--fondo-pagina);
+      color: var(--texto);
+      line-height: 1.5;
+      padding: 18px 12px;
+    }
+
+    .vf-wrapper {
+      max-width: 1020px;
+      margin: 0 auto;
+      background-color: var(--blanco);
+      border: 3px solid var(--oro);
+      border-radius: 14px;
+      overflow: hidden;
+      box-shadow: 0 14px 36px rgba(0, 0, 0, 0.35);
+    }
+
+    /* Header / Navegación */
+    .vf-header {
+      background: linear-gradient(135deg, var(--azul-noche) 0%, var(--azul-profundo) 55%, var(--azul-marino) 100%);
+      color: var(--blanco);
+      text-align: center;
+      padding: 20px 16px 14px;
+      border-bottom: 3px solid var(--oro);
+    }
+
+    .vf-logo-titulo {
+      font-size: 1.65rem;
+      font-weight: 900;
+      letter-spacing: 1px;
+      color: var(--oro-brillante);
+      text-transform: uppercase;
+    }
+
+    .vf-logo-sub {
+      font-size: 0.85rem;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: #e2e8f0;
+      margin-top: 2px;
+    }
+
+    .vf-nav {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px;
+      margin-top: 14px;
+      padding-top: 12px;
+      border-top: 1px solid rgba(255, 255, 255, 0.2);
+    }
+
+    .vf-nav a {
+      color: var(--blanco);
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 700;
+      padding: 6px 12px;
+      border-radius: 6px;
+      transition: background-color 0.2s ease, color 0.2s ease;
+    }
+
+    .vf-nav a:hover,
+    .vf-nav a.activo {
+      background-color: var(--oro);
+      color: var(--azul-noche);
+    }
+
+    /* Contenido */
+    .vf-main {
+      padding: 26px 20px 28px;
+    }
+
+    .vf-intro {
+      text-align: center;
+      margin-bottom: 24px;
+    }
+
+    .vf-intro h1 {
+      font-size: 1.8rem;
+      color: var(--azul-profundo);
+      margin-bottom: 8px;
+    }
+
+    .vf-intro p {
+      max-width: 720px;
+      margin: 0 auto 16px;
+      color: var(--texto-suave);
+      font-size: 0.98rem;
+    }
+
+    .vf-btn-oficial {
+      display: inline-block;
+      background: linear-gradient(180deg, var(--azul-marino), var(--azul-profundo));
+      color: var(--blanco);
+      border: 2px solid var(--oro);
+      padding: 12px 24px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 800;
+      font-size: 0.95rem;
+      letter-spacing: 0.4px;
+      transition: transform 0.15s ease;
+    }
+
+    .vf-btn-oficial:hover {
+      transform: translateY(-2px);
+    }
+
+    .vf-seccion-titulo {
+      text-align: center;
+      font-size: 1.12rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      color: var(--azul-profundo);
+      margin: 24px 0 14px;
+      letter-spacing: 0.5px;
+    }
+
+    .vf-pasos {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+    }
+
+    .vf-paso {
+      background-color: var(--fondo-tarjeta);
+      border: 1px solid var(--borde);
+      border-left: 4px solid var(--azul-marino);
+      border-radius: 10px;
+      padding: 14px 15px;
+    }
+
+    .vf-paso h2 {
+      font-size: 1rem;
+      color: var(--azul-profundo);
+      margin-bottom: 6px;
+    }
+
+    .vf-paso ul {
+      list-style: none;
+      font-size: 0.9rem;
+      color: var(--texto);
+    }
+
+    .vf-paso li {
+      padding: 2px 0;
+    }
+
+    .vf-docs {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+      margin-top: 10px;
+    }
+
+    .vf-doc-col {
+      background-color: var(--fondo-tarjeta);
+      border: 1px solid var(--borde);
+      border-radius: 10px;
+      padding: 16px 18px;
+    }
+
+    .vf-doc-col h3 {
+      text-align: center;
+      font-size: 1.06rem;
+      color: var(--azul-profundo);
+      margin-bottom: 3px;
+    }
+
+    .vf-doc-etiqueta {
+      text-align: center;
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: var(--azul-marino);
+      margin-bottom: 10px;
+    }
+
+    .vf-doc-col ul {
+      list-style: none;
+      font-size: 0.92rem;
+    }
+
+    .vf-doc-col li {
+      padding: 4px 0;
+    }
+
+    .vf-aviso {
+      margin-top: 18px;
+      text-align: center;
+      font-size: 0.84rem;
+      color: var(--texto-suave);
+    }
+
+    /* Footer */
+    .vf-footer {
+      background: linear-gradient(135deg, var(--azul-noche), var(--azul-profundo));
+      color: var(--blanco);
+      text-align: center;
+      padding: 18px 14px;
+      border-top: 3px solid var(--oro);
+    }
+
+    .vf-atencion {
+      font-size: 0.92rem;
+      font-weight: 800;
+      letter-spacing: 0.5px;
+      color: var(--oro-brillante);
+      margin-bottom: 12px;
+    }
+
+    .vf-wa-grupo {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+    }
+
+    .vf-wa-btn {
+      display: inline-block;
+      background-color: var(--verde-wa);
+      color: var(--blanco);
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.92rem;
+      padding: 8px 14px;
+      border-radius: 999px;
+      transition: background-color 0.2s ease;
+    }
+
+    .vf-wa-btn:hover {
+      background-color: var(--verde-wa-hover);
+    }
+
+    @media (max-width: 820px) {
+      .vf-pasos {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 600px) {
+      .vf-pasos,
+      .vf-docs {
+        grid-template-columns: 1fr;
+      }
+
+      .vf-intro h1 {
+        font-size: 1.48rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <section id="formulario-guyana" class="vf-wrapper" aria-label="Formulario de inmigración de Guyana">
+    <header class="vf-header">
+      <div class="vf-logo-titulo">VILLAR &amp; FAMILY GROUP</div>
+      <div class="vf-logo-sub">Boletos aéreos y gestión de viajes</div>
+      <nav class="vf-nav" aria-label="Menú principal">
+        <a href="index.html">Inicio</a>
+        <a href="index.html#promociones">Promociones</a>
+        <a href="index.html#solicita-tu-reserva">Solicita tu reserva</a>
+        <a href="formulario-guyana.html" class="activo">Formulario de Guyana</a>
+      </nav>
+    </header>
+
+    <main class="vf-main">
+      <div class="vf-intro">
+        <h1>Formulario de inmigración de Guyana</h1>
+        <p>
+          Guía oficial y rápida para completar tu registro antes de viajar. ¡Evita contratiempos!
+          Recuerda que este trámite en el portal oficial es gratuito.
+        </p>
+        <a
+          class="vf-btn-oficial"
+          href="https://ed.gpf.gov.gy/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          IR AL FORMULARIO OFICIAL (ED)
+        </a>
+      </div>
+
+      <h2 class="vf-seccion-titulo">Paso a paso: datos requeridos (en orden)</h2>
+      <div class="vf-pasos">
+        <article class="vf-paso">
+          <h2>1. Datos Personales</h2>
+          <ul>
+            <li>• Nombre completo (según pasaporte)</li>
+            <li>• Nacionalidad y fecha de nacimiento</li>
+            <li>• Teléfono y correo electrónico</li>
+          </ul>
+        </article>
+
+        <article class="vf-paso">
+          <h2>2. Datos del Pasaporte</h2>
+          <ul>
+            <li>• Número de pasaporte</li>
+            <li>• País emisor</li>
+            <li>• Fecha de emisión y vencimiento</li>
+          </ul>
+        </article>
+
+        <article class="vf-paso">
+          <h2>3. Vuelo y Viaje</h2>
+          <ul>
+            <li>• Aerolínea y motivo del viaje</li>
+            <li>• Número de vuelo</li>
+            <li>• Origen, destino y fechas</li>
+          </ul>
+        </article>
+
+        <article class="vf-paso">
+          <h2>4. Dirección en Guyana</h2>
+          <ul>
+            <li>• Dirección del hotel o alojamiento</li>
+            <li>• Ciudad</li>
+            <li>• Persona o contacto de referencia</li>
+          </ul>
+        </article>
+
+        <article class="vf-paso">
+          <h2>5. Declaración Aduana &amp; Salud</h2>
+          <ul>
+            <li>• Información sanitaria solicitada</li>
+            <li>• Artículos a declarar</li>
+            <li>• Efectivo o divisas sobre el límite</li>
+          </ul>
+        </article>
+
+        <article class="vf-paso">
+          <h2>6. Confirmación</h2>
+          <ul>
+            <li>• Enviar dentro del plazo indicado</li>
+            <li>• Revisar el correo de confirmación</li>
+            <li>• Guardar código de referencia y comprobante</li>
+          </ul>
+        </article>
+      </div>
+
+      <h2 class="vf-seccion-titulo">Documentos a presentar</h2>
+      <div class="vf-docs">
+        <div class="vf-doc-col">
+          <h3>Aeropuerto de Origen</h3>
+          <div class="vf-doc-etiqueta">Checklist Salida</div>
+          <ul>
+            <li>✓ Pasaporte vigente</li>
+            <li>✓ Boleto aéreo / itinerario confirmado</li>
+            <li>✓ Visa o autorización (si aplica)</li>
+            <li>✓ Comprobante o avance del formulario ED</li>
+            <li>✓ Certificados sanitarios (si aplican)</li>
+          </ul>
+        </div>
+
+        <div class="vf-doc-col">
+          <h3>Aeropuerto de Destino</h3>
+          <div class="vf-doc-etiqueta">Checklist Llegada</div>
+          <ul>
+            <li>✓ Pasaporte utilizado en el viaje</li>
+            <li>✓ Confirmación del formulario ED con referencia</li>
+            <li>✓ Boleto de regreso o continuación</li>
+            <li>✓ Dirección de hospedaje o contacto</li>
+            <li>✓ Soporte económico / documentación de respaldo</li>
+          </ul>
+        </div>
+      </div>
+
+      <p class="vf-aviso">
+        Los requisitos migratorios y de aerolíneas pueden variar según ruta, fecha y nacionalidad.
+        Confirma siempre los detalles antes de viajar.
+      </p>
+    </main>
+
+    <footer class="vf-footer">
+      <div class="vf-atencion">ATENCIÓN 24/7 • TRATO PRESENCIAL EN CAMAGÜEY</div>
+      <div class="vf-wa-grupo">
+        <a class="vf-wa-btn" href="https://wa.me/5353182091" target="_blank" rel="noopener noreferrer">
+          WhatsApp: +53 53182091
+        </a>
+        <a class="vf-wa-btn" href="https://wa.me/5355447804" target="_blank" rel="noopener noreferrer">
+          WhatsApp: +53 55447804
+        </a>
+        <a class="vf-wa-btn" href="https://wa.me/5356243038" target="_blank" rel="noopener noreferrer">
+          WhatsApp: +53 56243038
+        </a>
+      </div>
+    </footer>
+  </section>
+</body>
+</html>
