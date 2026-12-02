@@ -1,4 +1,3 @@
-
 <!doctype html>
 <html lang="es">
 <head>
@@ -42,7 +41,7 @@ h1{font:800 clamp(34px,5vw,58px)/1.02 "Playfair Display",Georgia,serif;margin:12
 nav{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10;box-shadow:0 5px 18px #10263d0c}
 .navinner{display:flex;align-items:center;justify-content:space-between;gap:18px;min-height:62px}
 .brand{font-weight:900;letter-spacing:.8px;color:var(--navy);white-space:nowrap}.brand span{color:var(--gold)}
-.navlinks{display:flex;gap:22px;align-items:center;font-size:13px;font-weight:700;color:#43576b}.navlinks a{text-decoration:none}.navlinks a:hover{color:#a77a22}
+.navlinks{display:flex;gap:20px;align-items:center;font-size:13px;font-weight:700;color:#43576b;flex-wrap:wrap}.navlinks a{text-decoration:none}.navlinks a:hover{color:#a77a22}
 .navcta{background:var(--navy);color:#fff!important;padding:10px 15px;border-radius:30px}
 section{padding:68px 0}.section-head{text-align:center;max-width:700px;margin:0 auto 30px}.kicker{color:#a77a22;text-transform:uppercase;letter-spacing:2px;font-size:11px;font-weight:900}
 h2{font:800 clamp(27px,3.5vw,38px)/1.15 "Playfair Display",Georgia,serif;color:var(--navy);margin:9px 0 12px}.section-head p{color:var(--muted);line-height:1.65;margin:0}
@@ -79,7 +78,7 @@ footer{background:#061d36;color:#d6e1eb;padding:28px 0;font-size:12px}.foot{disp
 .visitor-counter{display:flex;flex-direction:column;align-items:center;gap:10px;padding:22px 12px 30px;text-align:center;background:#fff}
 .visitor-counter strong{color:var(--navy);font-size:14px;letter-spacing:.5px}.visitor-counter img{display:block;width:auto;max-width:100%;height:34px}
 
-/* FORMULARIO */
+/* FORMULARIO DE RESERVA */
 .reservation-section{background:linear-gradient(180deg,#f5f8fb,#eef3f8)}
 .reservation-card{max-width:800px;margin:auto;background:#fff;border:1px solid var(--line);border-radius:16px;padding:clamp(20px,4vw,30px);box-shadow:0 10px 30px rgba(8,43,80,.06)}
 .reservation-intro{color:var(--muted);line-height:1.6;text-align:center;max-width:650px;margin:0 auto 20px;font-size:14px}
@@ -101,14 +100,33 @@ footer{background:#061d36;color:#d6e1eb;padding:28px 0;font-size:12px}.foot{disp
 .send-options{display:none;margin-top:16px;padding:16px;border-radius:12px;background:#f0fdf4;border:1px solid #bbf7d0}.send-options.show{display:block}.send-options p{font-size:12px;line-height:1.5;color:#166534;margin:0 0 10px}.send-buttons{display:flex;gap:8px;flex-wrap:wrap}.send-buttons a{background:#16a34a;color:white;padding:10px 14px;border-radius:999px;text-decoration:none;font-weight:800;font-size:12px;transition:.2s}.send-buttons a:hover{background:#15803d}
 .success-note{display:none;text-align:center;color:#166534;font-weight:800;padding:10px;font-size:13px;background:#f0fdf4;border-radius:8px;margin-top:10px}.success-note.show{display:block}
 
+/* APARTADO FORMULARIO DE INMIGRACIÓN DE GUYANA */
+.guyana-section{background:linear-gradient(180deg,#eef3f8,#fffdf8);border-top:2px solid var(--gold);border-bottom:2px solid var(--gold)}
+.guyana-card{max-width:960px;margin:auto;background:#fff;border:2px solid var(--gold);border-radius:18px;padding:clamp(20px,4vw,32px);box-shadow:0 12px 30px rgba(8,43,80,.08)}
+.guyana-cta-box{text-align:center;margin-bottom:26px}
+.guyana-steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:14px}
+.guyana-step{background:#f8fafc;border:1px solid var(--line);border-left:4px solid var(--blue);border-radius:12px;padding:14px 16px}
+.guyana-step h3{margin:0 0 8px;color:var(--navy);font-size:15px;font-weight:800}
+.guyana-step ul{margin:0;padding-left:18px;font-size:13px;color:var(--ink);line-height:1.55}
+.guyana-docs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:14px}
+.guyana-doc{background:#fbfcfe;border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+.guyana-doc h3{margin:0 0 4px;color:var(--navy);font-size:16px;text-align:center}
+.guyana-doc .sub{text-align:center;font-size:12px;font-weight:800;color:#a77a22;text-transform:uppercase;letter-spacing:.6px;margin-bottom:10px}
+.guyana-doc ul{margin:0;padding-left:18px;font-size:13px;color:var(--ink);line-height:1.6}
+.guyana-wa-bar{margin-top:22px;padding-top:18px;border-top:1px solid var(--line);text-align:center}
+.guyana-wa-bar p{margin:0 0 12px;font-size:13px;font-weight:700;color:var(--navy)}
+.guyana-wa-links{display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
+.guyana-wa-link{display:inline-flex;align-items:center;gap:6px;background:#16a34a;color:#fff;text-decoration:none;font-weight:800;font-size:13px;padding:10px 16px;border-radius:999px;transition:.2s}
+.guyana-wa-link:hover{background:#15803d;transform:translateY(-2px)}
+
 /* RESEÑAS */
 .reviews-section{background:#fff;padding:62px 0}.reviews-card{max-width:800px;margin:auto;background:#f9fbfd;border:1px solid var(--line);border-radius:18px;padding:clamp(18px,4vw,30px);box-shadow:0 10px 30px #17334d0a}
 .review-form{display:grid;gap:14px}.review-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.review-field{display:grid;gap:7px}.review-field label{font-weight:800;font-size:13px;color:#344b61}.review-field input,.review-field select,.review-field textarea{width:100%;border:1px solid #d7e0e9;border-radius:10px;padding:12px;font:inherit;background:white;color:var(--ink)}.review-field textarea{min-height:125px;resize:vertical}.review-help{font-size:12px;color:var(--muted);line-height:1.55}.review-empty{border:1px dashed #cbd7e2;background:#fff;border-radius:12px;padding:17px;text-align:center;color:var(--muted);font-size:13px;margin-bottom:20px;line-height:1.6}
 
-@media(max-width:850px){.hero{grid-template-columns:1fr;gap:20px}.cover-frame{max-width:620px;margin:auto}.grid{grid-template-columns:repeat(2,1fr)}.navlinks{gap:13px}}
+@media(max-width:850px){.hero{grid-template-columns:1fr;gap:20px}.cover-frame{max-width:620px;margin:auto}.grid{grid-template-columns:repeat(2,1fr)}.guyana-steps{grid-template-columns:repeat(2,1fr)}.navlinks{gap:13px}}
 @media(max-width:700px){.pay-list{grid-template-columns:repeat(2,minmax(0,1fr))}.pay{min-height:125px}}
 @media(max-width:640px){.review-form{padding:15px}}
-@media(max-width:600px){.wrap{width:min(100% - 26px,1160px)}.topline .wrap{justify-content:center;text-align:center}.hero{padding:28px 0}.hero-copy{text-align:center}.hero-copy p{margin-inline:auto}.hero-actions{justify-content:center}.navinner{min-height:58px}.navlinks a:not(.navcta){display:none}.grid,.service-grid,.contact-grid{grid-template-columns:1fr}section{padding:50px 0}.contact-panel,.qr-panel{padding:20px}.form-grid{grid-template-columns:1fr}.form-block{padding:14px}.reservation-actions .btn{width:100%}.counter-row{gap:6px}}
+@media(max-width:600px){.wrap{width:min(100% - 26px,1160px)}.topline .wrap{justify-content:center;text-align:center}.hero{padding:28px 0}.hero-copy{text-align:center}.hero-copy p{margin-inline:auto}.hero-actions{justify-content:center}.navinner{min-height:58px}.navlinks a:not(.navcta){display:none}.grid,.service-grid,.contact-grid,.guyana-steps,.guyana-docs{grid-template-columns:1fr}section{padding:50px 0}.contact-panel,.qr-panel{padding:20px}.form-grid{grid-template-columns:1fr}.form-block{padding:14px}.reservation-actions .btn{width:100%}.counter-row{gap:6px}}
 
 /* BANNER VILLAR & FAMILY */
 .villar-family-banner{text-align:center;background:linear-gradient(180deg,#fffdf8,#fff8eb);padding:40px 20px;border-bottom:2px solid var(--gold);box-shadow:0 4px 15px rgba(0,0,0,0.05)}
@@ -150,7 +168,9 @@ footer{background:#061d36;color:#d6e1eb;padding:28px 0;font-size:12px}.foot{disp
   <!-- SEGUNDA IMAGEN: PORTADA-VILLAR-BOLETOS -->
   <div class="cover-frame"><img src="portada-villar-boletos.webp" alt="Portada original de Villar & Family Group con contactos y código QR" loading="eager" decoding="async" fetchpriority="high"></div>
 </div></header>
-<nav><div class="wrap navinner"><a class="brand" href="#inicio">VILLAR <span>& FAMILY GROUP</span></a><div class="navlinks"><a href="#promociones">Promociones</a><a href="#reserva">Solicita tu reserva</a><a href="#servicios">Servicios</a><a href="#contacto">Contactos</a><a href="#resenas">Reseñas</a><a class="navcta" href="https://wa.me/5353182091" target="_blank" rel="noopener">WhatsApp</a></div></div></nav>
+
+<nav><div class="wrap navinner"><a class="brand" href="#inicio">VILLAR <span>& FAMILY GROUP</span></a><div class="navlinks"><a href="#promociones">Promociones</a><a href="#reserva">Solicita tu reserva</a><a href="#formulario-guyana">Formulario Guyana</a><a href="#servicios">Servicios</a><a href="#contacto">Contactos</a><a href="#resenas">Reseñas</a><a class="navcta" href="https://wa.me/5353182091" target="_blank" rel="noopener">WhatsApp</a></div></div></nav>
+
 <main>
 <section id="promociones"><div class="wrap">
   <div class="section-head"><div class="kicker">Explora las opciones</div><h2>Rutas y promociones aéreas</h2><p>Consulta las ofertas disponibles y solicita una cotización personalizada.</p></div>
@@ -165,7 +185,9 @@ footer{background:#061d36;color:#d6e1eb;padding:28px 0;font-size:12px}.foot{disp
     <article class="card"><img src="intercaribbean.webp" alt="Cuba - Jamaica con InterCaribbean" data-zoom loading="lazy" decoding="async"><div class="promo-caption">Trato presencial en CAMAGÜEY</div><div class="card-body"><div class="tag">07 · Jamaica</div><h3>INTERCARIBBEAN · Cuba – Jamaica</h3><p>Santiago de Cuba (SCU) – Kingston (KIN) todos los miércoles desde 550.00 USD.</p><a class="small-link" href="https://wa.me/5353182091?text=Hola%2C%20quiero%20consultar%20InterCaribbean%20a%20Kingston">Consultar vuelo →</a></div></article>
   </div>
 </div></section>
+
 <section class="reservation-cta top"><div class="wrap"><h2>✈ ¡TU PRÓXIMO VIAJE COMIENZA AQUÍ!</h2><p>Haz clic en el botón y completa nuestro formulario para solicitar la gestión de tu reserva.</p><a class="btn" href="#reserva">QUIERO SOLICITAR MI RESERVA →</a></div></section>
+
 <section class="reservation-section" id="reserva"><div class="wrap">
   <div class="section-head"><div class="kicker">Planifica tu próximo viaje</div><h2>Solicita tu reserva</h2></div>
   <p class="reservation-intro">Completa los datos de tu viaje y nuestro equipo recibirá tu solicitud por WhatsApp para revisar las opciones y atenderte personalmente.</p>
@@ -195,18 +217,134 @@ footer{background:#061d36;color:#d6e1eb;padding:28px 0;font-size:12px}.foot{disp
     <div class="send-options" id="sendOptions"><strong>Atención 24/7</strong><p>Elige el número de WhatsApp al que deseas enviar tu solicitud. Para que recibamos los pasaportes, recuerda adjuntarlos manualmente en WhatsApp antes de pulsar Enviar.</p><div class="send-buttons"><a id="sendPrimary" href="#" target="_blank" rel="noopener">+53 53182091</a><a id="sendSecondary" href="#" target="_blank" rel="noopener">+53 55447804</a><a id="sendTertiary" href="#" target="_blank" rel="noopener">+53 56243038</a></div></div>
   </div>
 </div></section>
+
+<!-- APARTADO: FORMULARIO DE INMIGRACIÓN DE GUYANA -->
+<section class="guyana-section" id="formulario-guyana">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="kicker">Guía para viajeros</div>
+      <h2>Formulario de inmigración de Guyana</h2>
+      <p>Prepara tus datos en orden antes de viajar y revisa los documentos necesarios en origen y destino. El trámite en el portal oficial es gratuito.</p>
+    </div>
+
+    <div class="guyana-card">
+      <div class="guyana-cta-box">
+        <a class="btn gold" href="https://ed.gpf.gov.gy/" target="_blank" rel="noopener">🌐 IR AL FORMULARIO OFICIAL (ED) →</a>
+        <p class="file-note" style="margin-top:10px;text-align:center">Guarda tu código de referencia o comprobante de confirmación una vez enviado.</p>
+      </div>
+
+      <h3 style="text-align:center;color:var(--navy);font-size:16px;font-weight:800;text-transform:uppercase;letter-spacing:.5px">Paso a paso: datos requeridos (en orden)</h3>
+      <div class="guyana-steps">
+        <article class="guyana-step">
+          <h3>1. Datos Personales</h3>
+          <ul>
+            <li>Nombre completo (según pasaporte)</li>
+            <li>Nacionalidad y fecha de nacimiento</li>
+            <li>Teléfono y correo electrónico</li>
+          </ul>
+        </article>
+
+        <article class="guyana-step">
+          <h3>2. Datos del Pasaporte</h3>
+          <ul>
+            <li>Número de pasaporte</li>
+            <li>País emisor</li>
+            <li>Fecha de emisión y vencimiento</li>
+          </ul>
+        </article>
+
+        <article class="guyana-step">
+          <h3>3. Vuelo y Viaje</h3>
+          <ul>
+            <li>Aerolínea y motivo del viaje</li>
+            <li>Número de vuelo</li>
+            <li>Origen, destino y fechas</li>
+          </ul>
+        </article>
+
+        <article class="guyana-step">
+          <h3>4. Dirección en Guyana</h3>
+          <ul>
+            <li>Dirección del hotel o alojamiento</li>
+            <li>Ciudad</li>
+            <li>Persona o contacto de referencia</li>
+          </ul>
+        </article>
+
+        <article class="guyana-step">
+          <h3>5. Declaración Aduana &amp; Salud</h3>
+          <ul>
+            <li>Información sanitaria solicitada</li>
+            <li>Artículos o mercancías a declarar</li>
+            <li>Efectivo o divisas sobre el límite</li>
+          </ul>
+        </article>
+
+        <article class="guyana-step">
+          <h3>6. Confirmación</h3>
+          <ul>
+            <li>Enviar dentro del plazo indicado</li>
+            <li>Revisar el correo de confirmación</li>
+            <li>Guardar código de referencia y comprobante</li>
+          </ul>
+        </article>
+      </div>
+
+      <h3 style="text-align:center;color:var(--navy);font-size:16px;font-weight:800;text-transform:uppercase;letter-spacing:.5px;margin-top:24px">Documentos a presentar</h3>
+      <div class="guyana-docs">
+        <div class="guyana-doc">
+          <h3>Aeropuerto de Origen</h3>
+          <div class="sub">Checklist Salida</div>
+          <ul>
+            <li>Pasaporte vigente</li>
+            <li>Boleto aéreo / itinerario confirmado</li>
+            <li>Visa o autorización (si aplica)</li>
+            <li>Comprobante o avance del formulario ED</li>
+            <li>Certificados sanitarios (si aplican)</li>
+          </ul>
+        </div>
+
+        <div class="guyana-doc">
+          <h3>Aeropuerto de Destino</h3>
+          <div class="sub">Checklist Llegada</div>
+          <ul>
+            <li>Pasaporte utilizado en el viaje</li>
+            <li>Confirmación del formulario ED con referencia</li>
+            <li>Boleto de regreso o continuación</li>
+            <li>Dirección de hospedaje o contacto</li>
+            <li>Soporte económico / documentación de respaldo</li>
+          </ul>
+        </div>
+      </div>
+
+      <p class="file-note" style="text-align:center;margin-top:16px">Los requisitos migratorios y de aerolíneas pueden variar según ruta, fecha y nacionalidad. Confirma siempre los detalles antes de viajar.</p>
+
+      <div class="guyana-wa-bar">
+        <p>ATENCIÓN 24/7 · TRATO PRESENCIAL EN CAMAGÜEY — ¿Necesitas ayuda con tu consulta?</p>
+        <div class="guyana-wa-links">
+          <a class="guyana-wa-link" href="https://wa.me/5353182091?text=Hola%2C%20necesito%20ayuda%20con%20la%20gu%C3%ADa%20del%20formulario%20de%20Guyana" target="_blank" rel="noopener">WhatsApp: +53 53182091</a>
+          <a class="guyana-wa-link" href="https://wa.me/5355447804?text=Hola%2C%20necesito%20ayuda%20con%20la%20gu%C3%ADa%20del%20formulario%20de%20Guyana" target="_blank" rel="noopener">WhatsApp: +53 55447804</a>
+          <a class="guyana-wa-link" href="https://wa.me/5356243038?text=Hola%2C%20necesito%20ayuda%20con%20la%20gu%C3%ADa%20del%20formulario%20de%20Guyana" target="_blank" rel="noopener">WhatsApp: +53 56243038</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section class="services" id="servicios"><div class="wrap"><div class="section-head"><div class="kicker">A tu lado en cada paso</div><h2>¿Qué podemos gestionar?</h2><p>Un servicio pensado para que puedas consultar, comparar y organizar tu viaje con acompañamiento personal.</p></div>
 <div class="service-grid">
 <div class="service"><div class="ico">🛫</div><h3>Gestión de boletos</h3><p>Orientación y gestión de opciones de vuelo según tu ruta, fechas y necesidades.</p></div>
 <div class="service"><div class="ico">📲</div><h3>Atención directa</h3><p>Contacto por WhatsApp y trato presencial en Camagüey para resolver tus consultas.</p></div>
 <div class="service"><div class="ico">🔎</div><h3>Verificación del boleto</h3><p>Entregamos boletos con código QR para que puedas verificar por ti mismo el estado de tu pasaje.</p></div>
 </div></div></section>
+
 <section class="payments"><div class="wrap"><div class="section-head"><div class="kicker" style="color:#f0cc79">Facilidades de pago</div><h2>Consulta las formas de pago</h2><p>Las opciones pueden variar según la ruta y la promoción. Confirma cuáles aplican a tu reserva antes de pagar.</p></div><div class="pay-list">
 <div class="pay"><span class="pay-icon">💵</span><strong>Efectivo USD</strong><small>En Cuba</small></div>
 <div class="pay"><span class="pay-icon">💵</span><strong>Efectivo USD</strong><small>En Destino</small></div>
 <div class="pay"><span class="pay-icon">💳</span><strong>Zelle</strong><small>Pago digital</small></div>
 <div class="pay"><span class="pay-icon">🏦</span><strong>Transferencia</strong><small>Bancaria</small></div>
 </div></div></section>
+
 <section id="contacto"><div class="wrap"><div class="section-head"><div class="kicker">Estamos para ayudarte</div><h2>Contacta con Villar & Family Group</h2><p>Cuéntanos a dónde deseas viajar y te ayudaremos a consultar las opciones disponibles.</p></div>
 <div class="contact-grid"><div class="contact-panel"><div class="tag">Gestor de Ventas · Luís Villar Robinson</div><div class="contact-list">
 <strong style="display:block;color:var(--navy);margin:4px 0 8px">Atención 24/7 · WhatsApp</strong>
@@ -224,6 +362,7 @@ footer{background:#061d36;color:#d6e1eb;padding:28px 0;font-size:12px}.foot{disp
 <div class="qr-panel"><img src="qr-contacto.webp" alt="Código QR de contacto y redes sociales" loading="lazy" decoding="async"><strong>Escanea y guarda nuestros contactos</strong><p>También puedes escribirnos directamente por WhatsApp para solicitar una cotización.</p><a class="btn gold" href="https://wa.me/5353182091" target="_blank" rel="noopener">Abrir WhatsApp</a></div>
 </div></div></section>
 </main>
+
 <section class="reviews-section" id="resenas"><div class="wrap"><div class="section-head"><div class="kicker">Tu experiencia nos importa</div><h2>Nuestros clientes hablan de nosotros</h2><p>Tu opinión ayuda a otras personas a viajar con mayor confianza. Gracias por compartir tu experiencia con VILLAR & FAMILY GROUP.</p></div>
 <div class="reviews-card"><div class="review-empty">💬 Escribe tu reseña con total libertad. Al pulsar el botón verde, tu mensaje se copiará automáticamente y se abrirá el grupo de WhatsApp de Villar & Family. Solo tienes que <strong>pegarlo en el chat del grupo</strong> (mantén pulsado el campo de mensaje → Pegar) y pulsar Enviar. <strong>Tu reseña se publica directamente en el grupo, no en la web.</strong></div>
 <form class="review-form" id="reviewForm">
@@ -233,11 +372,17 @@ footer{background:#061d36;color:#d6e1eb;padding:28px 0;font-size:12px}.foot{disp
 <button type="button" class="btn-wa-review" id="btnSendReview">📲 Enviar reseña al grupo Villar & Family</button>
 <p class="review-help">📲 <strong>Importante:</strong> debes unirte al grupo de WhatsApp de Villar & Family para dejar tu reseña allí. Tu opinión se comparte directamente en el grupo, no en la web.</p>
 </form></div></div></section>
+
 <section class="reservation-cta bottom"><div class="wrap"><h2>¿YA TIENES EN MENTE TU PRÓXIMO DESTINO?</h2><p>No esperes más. Haz clic y envíanos los datos de tu viaje; te atenderemos personalmente.</p><a class="btn" href="#reserva">✈ HAZ CLIC AQUÍ PARA SOLICITAR TU RESERVA</a></div></section>
+
 <section class="visitor-counter" aria-label="Contador de visitas"><strong>🌎 VISITAS A VILLAR & FAMILY GROUP</strong><a href="https://hits.sh/villarfamily.github.io/villarventaboletos/" target="_blank" rel="noopener" aria-label="Ver estadísticas de visitas"><img src="https://hits.sh/villarfamily.github.io/villarventaboletos.svg?view=total&style=for-the-badge&label=VISITAS" alt="Contador de visitas totales a Villar & Family Group"></a></section>
+
 <section class="team-section"><div class="wrap"><div class="section-head"><div class="kicker">Nuestro equipo</div><h2>Juntos por un mismo objetivo</h2><p>Un equipo familiar a tu lado para acompañarte en cada viaje.</p></div><img class="team-art" src="villar-family-contactos.webp" alt="Villar & Family Group, equipo familiar" loading="eager" decoding="async" fetchpriority="high"><div class="team-contacts"><strong>Contactos actualizados de atención 24/7</strong><p>Luis: <a href="https://wa.me/5353182091">+53 53182091</a> · Liusbel: <a href="https://wa.me/5355447804">+53 55447804</a> · Ana: <a href="https://wa.me/5356243038">+53 56243038</a></p><p>Correo de Liusbel: <a href="mailto:villarliusbel@gmail.com">villarliusbel@gmail.com</a></p></div></div></section>
+
 <footer><div class="wrap foot"><span>© <span id="year"></span> <strong>VILLAR & FAMILY GROUP</strong> · Gestión y venta de boletos aéreos</span><span>En colaboración con <strong>Caribbean Passion Jamaica</strong></span></div></footer>
+
 <div class="lightbox" id="lightbox" aria-label="Vista ampliada de promoción"><button class="close" id="close" aria-label="Cerrar">×</button><img id="zoomed" alt="Imagen promocional ampliada"></div>
+
 <script>
 document.getElementById('year').textContent=new Date().getFullYear();
 const passengerCounts={adults:1,children:0,infants:0};
@@ -300,5 +445,5 @@ document.getElementById('btnSendReview').addEventListener('click', function() {
   }
 });
 </script>
-</body></html>
-
+</body>
+</html>
