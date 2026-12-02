@@ -26,9 +26,14 @@ header{background:linear-gradient(115deg,#061d36,#0c416b);color:white;position:r
 .hero-copy .eyebrow{color:#f0cc79;font-weight:800;letter-spacing:2px;text-transform:uppercase;font-size:12px}
 h1{font:800 clamp(34px,5vw,58px)/1.02 "Playfair Display",Georgia,serif;margin:12px 0 14px}
 .hero-copy p{color:#dbe7f1;line-height:1.65;max-width:550px;font-size:16px}
-.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+.hero-actions{display:flex;flex-direction:column;align-items:flex-start;gap:10px;margin-top:22px}
+.hero-secondary-actions{display:flex;gap:10px;flex-wrap:wrap}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:13px 18px;border-radius:999px;text-decoration:none;font-weight:800;font-size:14px;transition:.2s;border:none;cursor:pointer}
 .btn.gold{background:var(--gold);color:#14283d}.btn.ghost{border:1px solid #ffffff70;color:white}.btn:hover{transform:translateY(-2px)}
+.btn.guyana{background:#f0cc79;color:#082b50;border:1px solid #d9ad50}
+.btn.guyana:hover{background:#e5be62;color:#082b50}
+.btn.resena{background:var(--green);color:#fff;border:1px solid #0e6b3b}
+.btn.resena:hover{background:#0e6b3b;color:#fff}
 .reservation-cta{background:linear-gradient(110deg,#082b50,#0d4773);color:#fff;border:1px solid #d9ad50;border-radius:18px;padding:20px 22px;margin:24px auto;box-shadow:0 12px 28px #082b5026;text-align:center}
 .reservation-cta p{margin:7px 0 14px;color:#e6eef6;line-height:1.55}
 .reservation-cta h2{margin:0;color:#fff;font-size:clamp(20px,3vw,27px)}
@@ -103,7 +108,16 @@ footer{background:#061d36;color:#d6e1eb;padding:28px 0;font-size:12px}.foot{disp
 /* APARTADO FORMULARIO DE INMIGRACIÓN DE GUYANA */
 .guyana-section{background:linear-gradient(180deg,#eef3f8,#fffdf8);border-top:2px solid var(--gold);border-bottom:2px solid var(--gold)}
 .guyana-card{max-width:960px;margin:auto;background:#fff;border:2px solid var(--gold);border-radius:18px;padding:clamp(20px,4vw,32px);box-shadow:0 12px 30px rgba(8,43,80,.08)}
-.guyana-cta-box{text-align:center;margin-bottom:26px}
+.guyana-entry-form{display:grid;gap:16px;margin-bottom:26px;padding:18px;border:1px solid #dce6f0;border-radius:14px;background:#f8fafc}
+.guyana-entry-form h3{margin:0 0 4px;color:var(--navy);font-size:16px;font-weight:800}
+.guyana-form-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.guyana-field{display:grid;gap:5px}
+.guyana-field label{font-weight:700;font-size:12px;color:#344b61}
+.guyana-field input,.guyana-field select{width:100%;min-height:40px;border:1px solid #cbd5e1;border-radius:8px;padding:8px 12px;font:inherit;background:#fff;color:var(--ink);font-size:14px}
+.guyana-field input:focus,.guyana-field select:focus{border-color:var(--blue);outline:2px solid rgba(13,71,115,.12)}
+.guyana-form-actions{display:flex;gap:12px;flex-wrap:wrap;align-items:center;justify-content:center;margin-top:6px}
+.guyana-ready-status{display:none;padding:10px 14px;border-radius:10px;background:#f0fdf4;border:1px solid #bbf7d0;color:#166534;font-size:12px;font-weight:700;text-align:center}
+.guyana-ready-status.show{display:block}
 .guyana-steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:14px}
 .guyana-step{background:#f8fafc;border:1px solid var(--line);border-left:4px solid var(--blue);border-radius:12px;padding:14px 16px}
 .guyana-step h3{margin:0 0 8px;color:var(--navy);font-size:15px;font-weight:800}
@@ -126,7 +140,7 @@ footer{background:#061d36;color:#d6e1eb;padding:28px 0;font-size:12px}.foot{disp
 @media(max-width:850px){.hero{grid-template-columns:1fr;gap:20px}.cover-frame{max-width:620px;margin:auto}.grid{grid-template-columns:repeat(2,1fr)}.guyana-steps{grid-template-columns:repeat(2,1fr)}.navlinks{gap:13px}}
 @media(max-width:700px){.pay-list{grid-template-columns:repeat(2,minmax(0,1fr))}.pay{min-height:125px}}
 @media(max-width:640px){.review-form{padding:15px}}
-@media(max-width:600px){.wrap{width:min(100% - 26px,1160px)}.topline .wrap{justify-content:center;text-align:center}.hero{padding:28px 0}.hero-copy{text-align:center}.hero-copy p{margin-inline:auto}.hero-actions{justify-content:center}.navinner{min-height:58px}.navlinks a:not(.navcta){display:none}.grid,.service-grid,.contact-grid,.guyana-steps,.guyana-docs{grid-template-columns:1fr}section{padding:50px 0}.contact-panel,.qr-panel{padding:20px}.form-grid{grid-template-columns:1fr}.form-block{padding:14px}.reservation-actions .btn{width:100%}.counter-row{gap:6px}}
+@media(max-width:600px){.wrap{width:min(100% - 26px,1160px)}.topline .wrap{justify-content:center;text-align:center}.hero{padding:28px 0}.hero-copy{text-align:center}.hero-copy p{margin-inline:auto}.hero-actions{align-items:center}.hero-secondary-actions{justify-content:center}.navinner{min-height:58px}.navlinks a:not(.navcta){display:none}.grid,.service-grid,.contact-grid,.guyana-steps,.guyana-docs,.guyana-form-grid{grid-template-columns:1fr}section{padding:50px 0}.contact-panel,.qr-panel{padding:20px}.form-grid{grid-template-columns:1fr}.form-block{padding:14px}.reservation-actions .btn,.guyana-form-actions .btn{width:100%}.counter-row{gap:6px}}
 
 /* BANNER VILLAR & FAMILY */
 .villar-family-banner{text-align:center;background:linear-gradient(180deg,#fffdf8,#fff8eb);padding:40px 20px;border-bottom:2px solid var(--gold);box-shadow:0 4px 15px rgba(0,0,0,0.05)}
@@ -137,10 +151,6 @@ footer{background:#061d36;color:#d6e1eb;padding:28px 0;font-size:12px}.foot{disp
 /* BOTON WHATSAPP RESEÑAS */
 .btn-wa-review{background:#25d366;color:#fff;display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 20px;border-radius:999px;font-weight:800;font-size:15px;text-decoration:none;border:none;cursor:pointer;margin-top:10px;transition:.2s;box-shadow:0 4px 15px rgba(37,211,102,0.3)}
 .btn-wa-review:hover{transform:translateY(-2px);background:#1eb956}
-
-/* Botón "Dejar una reseña" (hero) */
-.btn.resena{background:var(--green);color:#fff;border:1px solid #0e6b3b}
-.btn.resena:hover{background:#0e6b3b;color:#fff}
 </style>
 </head>
 <body>
@@ -160,16 +170,19 @@ footer{background:#061d36;color:#d6e1eb;padding:28px 0;font-size:12px}.foot{disp
     <p>Gestión y venta de boletos aéreos con atención cercana y personalizada. Te ayudamos a encontrar la opción que mejor se adapte a tu viaje.</p>
     <div class="hero-actions">
       <a class="btn gold" href="#reserva">✈ ¡Solicita tu reserva aquí!</a>
+      <button type="button" class="btn guyana" id="btnOpenGuyanaForm">📄 Formulario de inmigración de Guyana</button>
       <a class="btn resena" href="#resenas">⭐ Dejar una reseña ⭐</a>
-      <a class="btn ghost" href="#promociones">Ver promociones</a>
-      <a class="btn ghost" href="https://wa.me/5353182091?text=Hola%2C%20quiero%20consultar%20un%20vuelo" target="_blank" rel="noopener">Consultar por WhatsApp</a>
+      <div class="hero-secondary-actions">
+        <a class="btn ghost" href="#promociones">Ver promociones</a>
+        <a class="btn ghost" href="https://wa.me/5353182091?text=Hola%2C%20quiero%20consultar%20un%20vuelo" target="_blank" rel="noopener">Consultar por WhatsApp</a>
+      </div>
     </div>
   </div>
   <!-- SEGUNDA IMAGEN: PORTADA-VILLAR-BOLETOS -->
   <div class="cover-frame"><img src="portada-villar-boletos.webp" alt="Portada original de Villar & Family Group con contactos y código QR" loading="eager" decoding="async" fetchpriority="high"></div>
 </div></header>
 
-<nav><div class="wrap navinner"><a class="brand" href="#inicio">VILLAR <span>& FAMILY GROUP</span></a><div class="navlinks"><a href="#promociones">Promociones</a><a href="#reserva">Solicita tu reserva</a><a href="#formulario-guyana">Formulario Guyana</a><a href="#servicios">Servicios</a><a href="#contacto">Contactos</a><a href="#resenas">Reseñas</a><a class="navcta" href="https://wa.me/5353182091" target="_blank" rel="noopener">WhatsApp</a></div></div></nav>
+<nav><div class="wrap navinner"><a class="brand" href="#inicio">VILLAR <span>& FAMILY GROUP</span></a><div class="navlinks"><a href="#promociones">Promociones</a><a href="#reserva">Solicita tu reserva</a><a href="#formulario-guyana" id="navGuyanaLink">Formulario Guyana</a><a href="#servicios">Servicios</a><a href="#contacto">Contactos</a><a href="#resenas">Reseñas</a><a class="navcta" href="https://wa.me/5353182091" target="_blank" rel="noopener">WhatsApp</a></div></div></nav>
 
 <main>
 <section id="promociones"><div class="wrap">
@@ -222,16 +235,52 @@ footer{background:#061d36;color:#d6e1eb;padding:28px 0;font-size:12px}.foot{disp
 <section class="guyana-section" id="formulario-guyana">
   <div class="wrap">
     <div class="section-head">
-      <div class="kicker">Guía para viajeros</div>
+      <div class="kicker">Guía y preparación para viajeros</div>
       <h2>Formulario de inmigración de Guyana</h2>
-      <p>Prepara tus datos en orden antes de viajar y revisa los documentos necesarios en origen y destino. El trámite en el portal oficial es gratuito.</p>
+      <p>Introduce tus datos aquí para tenerlos listos y ordenados, y luego abre el formulario oficial de Guyana (ED). Recuerda que el trámite en el portal oficial es gratuito.</p>
     </div>
 
-    <div class="guyana-card">
-      <div class="guyana-cta-box">
-        <a class="btn gold" href="https://ed.gpf.gov.gy/" target="_blank" rel="noopener">🌐 IR AL FORMULARIO OFICIAL (ED) →</a>
-        <p class="file-note" style="margin-top:10px;text-align:center">Guarda tu código de referencia o comprobante de confirmación una vez enviado.</p>
-      </div>
+    <div class="guyana-card" id="guyanaFormContainer">
+      <form class="guyana-entry-form" id="guyanaDataForm">
+        <div>
+          <h3>Completa tus datos para el formulario de Guyana</h3>
+          <p class="file-note">Al hacer clic en el botón del formulario de Guyana, este bloque se activa listo para escribir tus datos directamente.</p>
+        </div>
+
+        <div class="guyana-form-grid">
+          <div class="guyana-field">
+            <label for="gyFullName">Nombre completo (según pasaporte) *</label>
+            <input id="gyFullName" name="gyFullName" type="text" required placeholder="Ej. María Pérez González">
+          </div>
+          <div class="guyana-field">
+            <label for="gyNationality">Nacionalidad *</label>
+            <input id="gyNationality" name="gyNationality" type="text" required placeholder="Ej. Cubana">
+          </div>
+          <div class="guyana-field">
+            <label for="gyPassport">Número de pasaporte *</label>
+            <input id="gyPassport" name="gyPassport" type="text" required placeholder="Ej. P123456">
+          </div>
+          <div class="guyana-field">
+            <label for="gyFlight">Aerolínea y número de vuelo *</label>
+            <input id="gyFlight" name="gyFlight" type="text" required placeholder="Ej. Aruba Airlines / Vuelo 123">
+          </div>
+          <div class="guyana-field">
+            <label for="gyArrivalDate">Fecha estimada de llegada a Guyana *</label>
+            <input id="gyArrivalDate" name="gyArrivalDate" type="date" required>
+          </div>
+          <div class="guyana-field">
+            <label for="gyAddress">Dirección / alojamiento y ciudad en Guyana *</label>
+            <input id="gyAddress" name="gyAddress" type="text" required placeholder="Ej. Hotel / dirección en Georgetown">
+          </div>
+        </div>
+
+        <div class="guyana-form-actions">
+          <button type="submit" class="btn dark">Guardar datos y preparar envío</button>
+          <a class="btn gold" id="btnOfficialGuyanaPortal" href="https://ed.gpf.gov.gy/" target="_blank" rel="noopener">🌐 IR AL FORMULARIO OFICIAL (ED) →</a>
+        </div>
+
+        <div class="guyana-ready-status" id="guyanaReadyStatus"></div>
+      </form>
 
       <h3 style="text-align:center;color:var(--navy);font-size:16px;font-weight:800;text-transform:uppercase;letter-spacing:.5px">Paso a paso: datos requeridos (en orden)</h3>
       <div class="guyana-steps">
@@ -408,6 +457,36 @@ document.getElementById('reservationForm').addEventListener('submit',e=>{
  document.getElementById('successNote').classList.add('show');
  document.getElementById('sendOptions').scrollIntoView({behavior:'smooth',block:'center'});
 });
+
+// Abrir formulario de Guyana listo para introducir datos
+function openGuyanaFormReady() {
+  const section = document.getElementById('formulario-guyana');
+  const firstInput = document.getElementById('gyFullName');
+  if (section) {
+    section.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
+  if (firstInput) {
+    setTimeout(function() {
+      firstInput.focus({ preventScroll: true });
+    }, 350);
+  }
+}
+
+document.getElementById('btnOpenGuyanaForm').addEventListener('click', openGuyanaFormReady);
+document.getElementById('navGuyanaLink').addEventListener('click', function() {
+  setTimeout(openGuyanaFormReady, 150);
+});
+
+document.getElementById('guyanaDataForm').addEventListener('submit', function(e) {
+  e.preventDefault();
+  const fullName = document.getElementById('gyFullName').value.trim();
+  const passport = document.getElementById('gyPassport').value.trim();
+  const arrival = document.getElementById('gyArrivalDate').value;
+  const statusBox = document.getElementById('guyanaReadyStatus');
+  statusBox.textContent = 'Datos listos para ' + fullName + ' (Pasaporte: ' + passport + ', Llegada: ' + arrival + '). Ahora puedes abrir el portal oficial ED para completar el registro oficial.';
+  statusBox.classList.add('show');
+});
+
 const box=document.getElementById('lightbox'),zoom=document.getElementById('zoomed');
 document.querySelectorAll('[data-zoom]').forEach(img=>img.addEventListener('click',()=>{zoom.src=img.src;zoom.alt=img.alt;box.classList.add('open')}));
 function closeBox(){box.classList.remove('open');zoom.src=''}
